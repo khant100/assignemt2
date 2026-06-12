@@ -1,7 +1,7 @@
 package controller;
 
 import jakarta.validation.Valid;
-import model.Event;
+import com.event.model.Event;
 import org.jboss.logging.MDC;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.ResponseEntity;
